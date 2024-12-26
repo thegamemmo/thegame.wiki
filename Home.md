@@ -83,6 +83,128 @@ Custom blockchain (C++), Unreal Engine 5 for game development, AR tech for mixed
 
 Address cryptocurrency and blockchain regulations, focusing on user data protection and financial transactions.
 
+## Development Roadmap
+
+### Sprint 0: Preparation (Pre-Development)
+
+**Duration:** TBD
+
+**Goals:**
+
+* Finalize project scope, vision, and initial architecture.
+* Set up development environment including Unreal Engine 5, C++ tools, and AI coding assistants.
+* Establish basic project management tools and version control (Git).
+* Research and select blockchain libraries or frameworks for preliminary exploration.
+
+### Sprint 1: Blockchain and Basic Economy
+
+**Duration:** TBD
+
+**Goals:**
+* Develop a custom blockchain in C++ with AI assistance.
+* Implement basic Proof of Work (PoW) where players act as nodes and miners.
+* Create native coin with minting capabilities.
+* Set up basic smart contracts for tokens and NFTs.
+
+### Sprint 2: Game Core Mechanics and Integration
+
+**Duration:** TBD
+
+**Goals:**
+* Basic game world setup in Unreal Engine 5 (planets, space).
+* Integrate blockchain into the game for asset minting and player transactions.
+* Prototype player movement, basic interactions, and inventory systems.
+* Begin designing the economy system within the game environment.
+
+### Sprint 3: Player Interaction and Economy Testing
+
+**Duration:** TBD
+
+**Goals:**
+* Develop more complex player interactions (trading, combat).
+* Implement and test the in-game marketplace for asset transactions.
+* Refine the economic model, ensuring balance in supply/demand.
+* Initial testing of the blockchain's performance under load.
+
+### Sprint 4: AR Integration and Environment Expansion
+
+**Duration:** TBD
+
+**Goals:**
+* Prototype AR functionality for exploring Earth in the game context.
+* Expand game environments with additional planets and space stations.
+* Enhance visual and sound design for immersion.
+* Work on performance optimization for AR features.
+
+### Sprint 5: UI/UX and Onboarding
+
+**Duration:** TBD
+
+**Goals:**
+* Design and implement user-friendly UI for blockchain interactions.
+* Create tutorial and onboarding process for new players.
+* Ensure accessibility of blockchain concepts to non-experts.
+* User testing for UI/UX feedback.
+
+### Sprint 6: Security and Scalability
+
+**Duration:** TBD
+
+**Goals:**
+* Audit and enhance blockchain security.
+* Scale testing for blockchain operations, ensuring it can handle many concurrent users.
+* Implement or plan for future scalability features like sharding or side-chains.
+
+### Sprint 7: Closed Beta Preparation
+
+**Duration:** TBD
+
+**Goals:**
+* Finalize features for closed beta (limited gameplay areas, basic economy).
+* Set up beta test infrastructure (servers, data collection for feedback).
+* Plan beta testing strategy, including community engagement.
+
+### Sprint 8: Closed Beta and Feedback Iteration
+
+**Duration:** TBD
+
+**Goals:**
+* Launch closed beta.
+* Collect and analyze player feedback.
+* Iterate on gameplay, economy, and blockchain functionalities.
+* Address major bugs and performance issues.
+
+### Sprint 9: Open Beta and Final Adjustments
+
+**Duration:** TBD
+
+**Goals:**
+* Open beta release to a wider audience.
+* Implement changes based on closed beta feedback.
+* Final polish on gameplay, graphics, and economic balance.
+* Prepare marketing material for full launch.
+
+### Sprint 10: Launch Preparation
+
+**Duration:** TBD
+
+**Goals:**
+* Final testing of all systems.
+* Full documentation of game mechanics and blockchain interactions.
+* Legal review of terms of service, especially regarding crypto and NFTs.
+* Marketing campaign ramp-up.
+
+### Post-Launch:
+
+**Continuous Development:**
+* Ongoing updates based on player feedback.
+* Expansion of game world, new features, and blockchain enhancements.
+
+**Notes:**
+* Each sprint includes time for review, planning for the next sprint, and potential buffer for unforeseen issues.
+* Agile methodology entails flexibility; sprint durations might adjust based on progress and feedback.
+* Post-launch, development will continue in sprints, focusing on community-driven updates, new content, and maintaining the blockchain's integrity and performance.
+
 ## Management and Organization:
 
 **Founder:** Dane, with roles expanding to include:
