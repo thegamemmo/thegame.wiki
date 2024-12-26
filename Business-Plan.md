@@ -57,16 +57,17 @@ The integration of AR for a mixed reality experience is still underexplored in m
 
 **Online Marketing:**
 
-Use social media, gaming forums, blockchain communities, and tech blogs for promotion.
-Engage in influencer partnerships, especially with those in tech, gaming, and cryptocurrency spaces.
+* Use social media, gaming forums, blockchain communities, and tech blogs for promotion.
+* Engage in influencer partnerships, especially with those in tech, gaming, and cryptocurrency spaces.
 
 **Community Building:**
 
-**Early access for community testers.**
-**Regular updates via blogs, videos, and AMAs to keep the community engaged.**
-**Launch Strategy: **
-**Beta testing phase with community feedback.**
-**Staged rollout to manage server load and player expectations.**
+* Early access for community testers.
+* Regular updates via blogs, videos, and AMAs to keep the community engaged.
+
+**Launch Strategy:**
+* Beta testing phase with community feedback.
+* Staged rollout to manage server load and player expectations.
 
 ## Operational Plan
 
