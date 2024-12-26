@@ -85,7 +85,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 
 ## Development Roadmap
 
-### Sprint 0: Preparation (Pre-Development)
+### [[Sprint 0: Preparation]] (Pre-Development)
 
 **Duration:** TBD
 
@@ -96,7 +96,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Establish basic project management tools and version control (Git).
 * Research and select blockchain libraries or frameworks for preliminary exploration.
 
-### Sprint 1: Blockchain and Basic Economy
+### [[Sprint 1: Blockchain and Basic Economy]]
 
 **Duration:** TBD
 
@@ -106,7 +106,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Create native coin with minting capabilities.
 * Set up basic smart contracts for tokens and NFTs.
 
-### Sprint 2: Game Core Mechanics and Integration
+### [[Sprint 2: Game Core Mechanics and Integration]]
 
 **Duration:** TBD
 
@@ -116,7 +116,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Prototype player movement, basic interactions, and inventory systems.
 * Begin designing the economy system within the game environment.
 
-### Sprint 3: Player Interaction and Economy Testing
+### [[Sprint 3: Player Interaction and Economy Testing]]
 
 **Duration:** TBD
 
@@ -126,7 +126,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Refine the economic model, ensuring balance in supply/demand.
 * Initial testing of the blockchain's performance under load.
 
-### Sprint 4: AR Integration and Environment Expansion
+### [[Sprint 4: AR Integration and Environment Expansion]]
 
 **Duration:** TBD
 
@@ -136,7 +136,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Enhance visual and sound design for immersion.
 * Work on performance optimization for AR features.
 
-### Sprint 5: UI/UX and Onboarding
+### [[Sprint 5: UI/UX and Onboarding]]
 
 **Duration:** TBD
 
@@ -146,7 +146,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Ensure accessibility of blockchain concepts to non-experts.
 * User testing for UI/UX feedback.
 
-### Sprint 6: Security and Scalability
+### [[Sprint 6: Security and Scalability]]
 
 **Duration:** TBD
 
@@ -155,7 +155,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Scale testing for blockchain operations, ensuring it can handle many concurrent users.
 * Implement or plan for future scalability features like sharding or side-chains.
 
-### Sprint 7: Closed Beta Preparation
+### [[Sprint 7: Closed Beta Preparation]]
 
 **Duration:** TBD
 
@@ -164,7 +164,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Set up beta test infrastructure (servers, data collection for feedback).
 * Plan beta testing strategy, including community engagement.
 
-### Sprint 8: Closed Beta and Feedback Iteration
+### [[Sprint 8: Closed Beta and Feedback Iteration]]
 
 **Duration:** TBD
 
@@ -174,7 +174,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Iterate on gameplay, economy, and blockchain functionalities.
 * Address major bugs and performance issues.
 
-### Sprint 9: Open Beta and Final Adjustments
+### [[Sprint 9: Open Beta and Final Adjustments]]
 
 **Duration:** TBD
 
@@ -184,7 +184,7 @@ Address cryptocurrency and blockchain regulations, focusing on user data protect
 * Final polish on gameplay, graphics, and economic balance.
 * Prepare marketing material for full launch.
 
-### Sprint 10: Launch Preparation
+### [[Sprint 10: Launch Preparation]]
 
 **Duration:** TBD
 
