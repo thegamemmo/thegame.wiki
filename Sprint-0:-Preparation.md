@@ -1,5 +1,3 @@
-### Sprint 0: Preparation
-
 **Duration:** TBD
 
 **Goals:**
